@@ -24,11 +24,11 @@
 | S07 | Mar 24/11 | Listening P3–P4 | Audio : P3 **3 associations** + P4 **3 QCM** ; travailler les mots-clés et les distracteurs. | 30 min | Corrigé + IA | ✅ Acquis provisoire (réalisé le 27/11 : P3 2/2, 1 question neutralisée ; P4 3/3 ; total 5/5) |
 | S08 | Jeu 26/11 | Speaking P1–P2 | **Mode vocal** : entretien sur loisirs et préférence intérieur/extérieur ; comparaison **verbale** de deux photos fictives (projet scientifique en classe / randonnée). | 30 min | IA conversation vocale | 🟠 À revoir (réalisé le 27/11 ; expression compréhensible, comparaison et fluidité à renforcer ; évaluation partielle, prononciation N/E) |
 | S09 | Sam 28/11 | Speaking P3–P4 | **Mode vocal** : discussion collaborative simulée, décision puis questions de suivi ; feedback concis sur interaction/fluidité. | 30 min | IA conversation vocale | 🟠 À revoir (réalisé le 05/12 ; arguments et interaction solides, fluidité et structure à consolider ; prononciation N/E) |
-| S10 | Mar 01/12 | Mini-simulation R&U | **20 min chronométrées** : 12 questions réparties entre P1–P7 (courts extraits) ; 10 min correction et stratégie. **Partielle**. | 30 min | IA + corrigé | ⏳ À travailler |
-| S11 | Jeu 03/12 | Mini-simulation Writing | **25 min** : plan et développement d'un texte argumentatif **~120 mots** ou une réponse Part 2 ciblée ; 5 min retour. **Partielle**. | 30 min | IA | ⏳ À travailler |
-| S12 | Sam 05/12 | Mini-simulation Listening | **20–25 min** : sélection de questions sur les 4 parties, puis 5–10 min de correction. **Partielle**. | 30 min | Corrigé + IA | ⏳ À travailler |
-| S13 | Mar 08/12 | Simulation Speaking | **Mode vocal** : environ 14 min de simulation intégrale adaptée avec IA partenaire fictif, puis 10 min de bilan et 5 min de reprise. | 30 min | IA conversation vocale | ⏳ À travailler |
-| S14 | Jeu 10/12 | Révision finale | 10 min de questions sur erreurs fréquentes, 10 min expression orale légère, 5 min stratégies et 5 min préparation pratique. **Fin de la préparation.** | 30 min | IA | ⏳ À travailler |
+| S10 | Mar 01/12 | Mini-simulation R&U | **À réaliser après S09 (date prévue dépassée)** : 25 min sur **sujet officiel B2 First for Schools** (parties P1–P4, sans modifier les énoncés), puis 5 min de correction sur **answer key Cambridge**. Compter les points Cambridge, dont P4 sur 0/1/2. Épreuve partielle : ne pas extrapoler de score Scale. | 30 min | Sujet + corrigé Cambridge, IA pour explications | ⏳ À travailler (priorité prochaine séance) |
+| S11 | Jeu 03/12 | Mini-simulation Writing | **À réaliser après S10** : rédiger **140–190 mots** en 25 min sur une consigne **officielle B2 First for Schools** (Part 1 ou Part 2), puis 5 min de contrôle des points demandés. Correction sur les **4 critères Cambridge 0–5** à l'aide du handbook et d'exemples d'examinateurs ; note /20 indicative car une seule tâche et temps abrégé. | 30 min | Consigne officielle + critères Cambridge + évaluation IA indicative | ⏳ À travailler |
+| S12 | Sam 05/12 | Mini-simulation Listening | **À réaliser à la prochaine séance Listening** : 20–25 min avec les **vrais fichiers audio Cambridge B2 First for Schools**, écoute deux fois comme à l'examen, puis 5–10 min de correction avec **answer key officiel** ; choisir des parties entières si possible. Aucun audio fictif lu par l'IA pour une validation de niveau. | 30 min | Audio + corrigé Cambridge | ⏳ À travailler |
+| S13 | Mar 08/12 | Simulation Speaking | **Simulation des 4 parties (~14 min)** : P1 entretien, P2 **deux vraies photos** d'un support officiel autorisé, P3 discussion + décision avec partenaire fictif, P4 approfondissement ; 10 min de retour avec **cinq critères Cambridge** et vidéos/commentaires officiels en référence ; 5 min de reprise. Pronunciation N/E si audio non exploitable ; pas de /60 si un critère manque. | 30 min | Tâches officielles + critères Cambridge ; IA partenaire/évaluation indicative | ⏳ À travailler |
+| S14 | Jeu 10/12 | Révision finale | Révision ciblée sur les **erreurs constatées dans les sujets officiels** : 10 min R&U, 10 min Speaking léger, 5 min Writing/Listening stratégies, 5 min vérification pratique et gestion du stress. **Aucun test inédit chronophage** ; repos le 11/12. | 30 min | Bilans précédents + Cambridge | ⏳ À travailler |
 
 ### Charge hebdomadaire
 
@@ -67,6 +67,39 @@
 **Interprétation du score global Cambridge English Scale** (après une simulation complète valide) : **180–190 = Grade A / C1**, **173–179 = Grade B / B2**, **160–172 = Grade C / B2**, **140–159 = Level B1**, **moins de 140 = en dessous du niveau B1 certifié sur ce diplôme**. Le résultat se détermine par le **score global** ; aucune compétence isolée ne doit nécessairement atteindre 160. La zone **157–163** est proche de la frontière et doit être traitée avec prudence.
 
 **Rétrocompatibilité S01–S06** : conserver les réponses et notes historiques. En S03, Reading P5 **3/3 → 6/6 pts**, P6 **3/3 → 6/6 pts**, P7 **4/4 → 4/4 pts**, soit **16/16 points sur ces items d'entraînement**, non 10 points officiels. En S02, les deux transformations P4 avaient été consignées **0/2 en nombre de réponses** ; le barème Cambridge est **/4 points** mais leur attribution exacte **0/1/2 par item est à réexaminer sur l'énoncé et les réponses complets** ; ne pas inventer une note reconstituée. S01 n'offre pas de ventilation suffisante pour recalculer les points pondérés. Writing S01/S04/S05 : les /20 respectent les quatre critères officiels, **mais sont partiels**. S06 : **13/15 points de mini-Listening IA**, non convertible. S01 Speaking : **13/20 sur quatre critères observables, historique**, sans Pronunciation ; **aucun /60 ni Cambridge English Scale**.
+
+## Protocole renforcé de confirmation B2 — à partir du 5 décembre 2026
+
+**Objectif : augmenter les chances de réussir le B2 le 12/12, sans présenter les simulations courtes comme une certification.** Le seuil officiel de délivrance B2 est un **score global Cambridge English Scale ≥ 160**, établi à l'examen. Viser une marge de sécurité (165–170) est un objectif de préparation, **pas** un seuil de réussite supplémentaire. Il reste peu de temps : priorité aux erreurs à fort rendement et au repos, sans promesse de résultat.
+
+**Source unique pour les exercices validants** : [Cambridge — B2 First for Schools, préparation et sujets gratuits](https://www.cambridgeenglish.org/fr/exams-and-tests/first-for-schools/how-to-prepare/). Cette page propose sujets sur papier/digital, bandes audio originales, clés de correction et vidéos de Speaking. Compléments : [handbook B2 First for Schools](https://www.cambridgeenglish.org/Images/167792-b2-first-for-schools-handbook.pdf) (consignes, critères, exemples de productions) et [guide de conversion des scores d'entraînement](https://www.cambridgeenglish.org/fr/Images/646304-b2scale.pdf).
+
+### Règles de fiabilité — applicables avant chaque nouvelle question
+1. **Ne pas inventer** d'énoncé en le présentant comme un sujet Cambridge. Utiliser le document officiel tel quel ; si le support n'est pas accessible dans le chat, demander à l'élève de l'ouvrir depuis Cambridge ou de partager l'extrait/la copie. Ne pas reconstruire les réponses de mémoire.
+2. **Révéler le corrigé seulement après les réponses**. Évaluer R&U / Listening avec la clé originale et le barème officiel, en citant le test, la partie et les numéros ; conserver le nombre total de points de la partie même si l'exercice est incomplet (et indiquer la fraction effectivement faite).
+3. **Listening** : utiliser les enregistrements Cambridge d'origine, idéalement deux écoutes, **jamais la lecture par la voix de l'IA** comme substitut dans une séance dite « confirmée ». La voix ChatGPT peut guider et corriger, pas imiter un fichier audio officiel.
+4. **Writing** : consigne Cambridge inchangée, respecter **140–190 mots** ; noter Content, Communicative Achievement, Organisation, Language /5 chacun. Une seule production = /20 indicatif, pas /40 ni score Scale.
+5. **Speaking** : supports officiels pour les photos et tâches ; noter chaque critère disponible, avec exemples observés. Un partenaire IA ne remplace pas une vraie épreuve en binôme. **Pronunciation N/E** si seule la transcription est accessible ; **ne pas fabriquer un /60 ni une note Scale**.
+6. **Preuve et statut** : journaliser pour chaque séance la **source exacte (titre/lien, sample test n°), partie, conditions, temps, réponses, corrections et score brut**. Libellés : **« entraînement IA non confirmé »**, **« sujet Cambridge corrigé — partiel »**, ou **« simulation complète officielle d'entraînement »** si toutes les conditions sont réunies. Seule une épreuve officielle ou un test complet approprié permet d'envisager une conversion Scale prudente ; l'IA ne peut certifier le niveau.
+7. **Diagnostic ciblé** : après chaque séance, choisir 1–2 erreurs à travailler au rendez-vous suivant. Pour S10 viser collocations, prépositions et transformations ; pour S11 consigne et organisation ; pour S12 détails précis/distracteurs ; pour S13 fluidité et comparaison. Préserver les résultats S01–S09, mais les traiter comme **indications de progression**, pas preuves de maîtrise au format réel.
+
+### Séquencement des séances restantes (5–10 décembre)
+- **S10, puis S11, puis S12** : à faire dans cet ordre si le temps le permet, en utilisant des **supports officiels**. Les dates initiales S10 (01/12), S11 (03/12) et S12 (05/12) étaient des dates prévues, **pas des séances réalisées**. Ne jamais cocher « fait » sans réponses effectives.
+- **S13 le 8 décembre** : Speaking complet adapté, avec de vraies photos, puis correction formative sur les critères Cambridge.
+- **S14 le 10 décembre** : uniquement consolidation légère, puis repos le 11/12.
+- En cas de contrainte de temps, **ne pas empiler de séances ou dépasser le rythme raisonnable** : conserver S10–S12 en « non réalisé » si nécessaire. Une mini-séance réussie, même sur support officiel, ne permet pas à elle seule d'affirmer « B2 confirmé ».
+
+### Tableau de confirmation (preuves à renseigner, non prévalidées)
+
+| Compétence | Preuve officielle attendue | Résultat | Validation |
+|---|---|---|---|
+| Reading | Questions Cambridge P1, P5–P7 + corrigé | À mesurer | Non confirmé |
+| Use of English | Questions Cambridge P2–P4 + corrigé, P4 0/1/2 | À mesurer | Non confirmé |
+| Writing | Sujet Cambridge de 140–190 mots + 4 critères | À mesurer | Non confirmé |
+| Listening | Audio Cambridge d'origine + corrigé, 2 écoutes | À mesurer | Non confirmé |
+| Speaking | Quatre parties + vraies photos + 5 critères observables | À mesurer | Non confirmé |
+
+**Attention au bilan** : les scores S06 (13/15), S07 (5/5) et S09 (estimation orale 15/20 mentionnée en conversation) ne sont **pas comparables** au score 160 de la Cambridge English Scale. Le « 15/20 » oral est une appréciation informelle, non une note officielle ni un score à substituer au barème Speaking /60.
 
 ## Validation des acquis et rôle des évaluateurs
 
